@@ -1,1 +1,1 @@
-[tbd]
+![Vuex Unidirectional Data Flow](https://i.imgur.com/6G3Hmhy.jpg)
