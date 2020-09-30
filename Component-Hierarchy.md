@@ -1,1 +1,1 @@
-[tbd]
+![VueJS Component Hierarchy](https://i.imgur.com/OeF4ClK.jpg)
